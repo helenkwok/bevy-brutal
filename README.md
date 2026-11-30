@@ -5,6 +5,7 @@ Experimental Bevy 0.20 + ash/Vulkan work toward a seamless universe → solar sy
 Inspired by [BRUTAL](https://github.com/ahwootech/BRUTAL)'s design ideas; this is an independent Rust codebase and does **not** include BRUTAL source.
 
 See [starter.md](starter.md) for the working notes, and [CREDITS.md](CREDITS.md) for third-party and data licences.
+Research notes for the synthetic-galaxy (paid) build, with sources and licences: [docs/galaxy_modelling_research.md](docs/galaxy_modelling_research.md).
 
 ## Observed nearby universe: GCNS (data first)
 
